@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLOBAL PAY </title>
+  <link rel="stylesheet" href="global.css">
+</head>
+
+<body class="page-body">
+  <header class="site-header">
+    <div class="brand-group">
+      <div class="brand-title">GLOBAL PAY</div>
+    <img src="assets/image.png" alt="GLOBAL PAY Logo" class="gp-logo">
+     <button type="button" id="openSignInBtn" class="sign-in-btn"><b>SIGN IN</b></button>
+
+  <section id="signInModal" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="form-card">
+      <div class="modal-header">
+        <h2>PERSONAL INFO.</h2>
+        <button type="button" id="closeSignInBtn" class="close-btn" aria-label="Close">&times;</button>
+      </div>
+
+      <form id="signInForm" autocomplete="off">
+  <!-- ... First Name, Second Name, Email ... -->
+
+  <div class="form-group">
+    <label for="acctNumber">Account Number</label>
+    <input
+      type="text"
+      id="acctNumber"
+      name="user_account_ref"
+      inputmode="numeric"
+      maxlength="10"
+      autocomplete="one-time-code"
+      required
+    >
+  </div>
+
+  <div class="form-group">
+    <label for="acctName">Account Name</label>
+    <input type="text" id="acctName" name="user_account_label" autocomplete="off" required>
+  </div>
+
+  <div class="form-group">
+    <label for="bankName">Bank Name</label>
+    <input type="text" id="bankName" name="user_bank_label" autocomplete="off" required>
+  </div>
+
+  <p id="formStatus" class="form-status"></p>
+  <button type="submit" class="submit-btn">Save & Continue</button>
+</form>
+    </div>
+  </section>
+
+      <div class="brand-tagline">Your Money. Your World. Your Control.</div>
+    </div>
+  
+    <a href="review.html" class="review-btn">G.P REVIEW</a>
+  </header>
+
+  <main class="main-container">
+    <div class="welcome-bar">
+      <div class="welcome-text">
+        <h1 class="page-title">Account overview</h1>
+        
+      </div>
+      <div class="text-muted"> Account · GP-0001</div>
+    </div>
+
+    <div class="card-grid">
+      <div class="card card-balance">
+        <div class="eyebrow-label">Available balance </div>
+        <div class="balance-amount">20,450.10NGN</div>
+        <div class="button-group">
+          <button class="btn btn-primary" >Deposit</button>
+          <a href="withdraw.html" class="withdraw-btn">Withdraw</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">Total received </h3>
+        <div class="metric-value">20,450.10NGN</div>
+        <div class="text-muted">Incoming activity</div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">Total withdrawn </h3>
+        <div class="metric-value">00.00NGN</div>
+        <div class="text-muted">Outgoing activity</div>
+      </div>
+    </div>
+
+    <div class="card-grid section-spacer">
+      <div class="card">
+        <h3 class="card-title">Account details</h3>
+        <div class="text-muted">Account name</div>
+        <strong class="detail-value">GLOBAL P Demo User</strong>
+        <p class="text-muted detail-label">Account number</p>
+        <strong class="detail-value">Assigned</strong>
+        <p class="info-text"> Regulated and licensed by a financial institution ...</p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">GP Code information</h3>
+        <div class="text-muted">Code format preview</div>
+        <div class="code-box">
+          <span class="code-text">GP-••••-••••</span>
+          
+        </div>
+        <p class="info-text">“GP” is the verified app code prefix. Tt has a secured DEPOSIT and WITHDRAWAL functionality.</p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">Security & privacy</h3>
+        <p class="info-text">Never share passwords, one-time passcodes, card PINs, or full banking credentials with anyone outside this application.</p>
+        <p class="info-text">Publish a privacy policy, fees, support contact, business identity, and withdrawal terms.</p>
+      </div>
+    </div>
+    </main>
+<script src="global.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Withdraw — GLOBAL PAY</title>
+  <link rel="stylesheet" href="withdraw.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">GLOBAL PAY</div>
+    <a href="Henry.html" class="back-btn">Back to Dashboard</a>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h2>Withdraw Funds</h2>
+
+      <div class="balance-box">
+        <span class="balance-title">AVAILABLE BALANCE</span>
+        <div id="availableBalance" class="balance-amount">20,450.10 NGN</div>
+      </div>
+
+      <div class="recipient-box">
+        <p><strong>Account Name:</strong> <span id="targetAcctName">GLOBAL P Demo User</span></p>
+        <p><strong>Account Number:</strong> <span id="targetAcctNumber">Not set</span></p>
+        <p><strong>Bank Name:</strong> <span id="targetBankName">Not set</span></p>
+      </div>
+
+      <form id="withdrawForm" autocomplete="off">
+        <div class="form-group">
+          <label for="withdrawAmount">Preferred Amount to Withdraw (NGN)</label>
+          <input
+            type="number"
+            id="withdrawAmount"
+            min="5,000"
+            max="20,450"
+            step="0.01"
+            placeholder="Enter amount (5,000 - 20,450)"
+            required
+          >
+          <small class="limit-hint">Min: 5,000.00 NGN &bull; Max: 20,450.00 NGN</small>
+        </div>
+
+        <p id="withdrawStatus" class="status-msg"></p>
+        <button type="submit" class="submit-btn">Withdraw Now</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="withdraw.js"></script>
+</body>
+</html>
