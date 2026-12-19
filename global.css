@@ -278,8 +278,8 @@
   padding: 0.55rem 1.1rem;
   cursor: pointer;
   font-size: 0.9rem;
-  margin-left: 500px;
-  margin-bottom: 50px;
+  margin-left: 0;
+  margin-bottom: 0;
 }
 
 .sign-in-btn:hover {
@@ -435,8 +435,3 @@
   }
 }
 
-@media screen and (max-width: 768px) {
-    body {
-        background-color: red !important;
-    }
-}
