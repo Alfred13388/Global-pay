@@ -8,56 +8,40 @@
 </head>
 
 <body class="page-body">
-  <header class="site-header">
+ <header class="site-header">
+
     <div class="brand-group">
-      <div class="brand-title">GLOBAL PAY</div>
-    <img src="assets/image.png" alt="GLOBAL PAY Logo" class="gp-logo">
-     <button type="button" id="openSignInBtn" class="sign-in-btn"><b>SIGN IN</b></button>
+        <div class="brand-title">GLOBAL PAY</div>
 
-  <section id="signInModal" class="modal-backdrop hidden" aria-hidden="true">
-    <div class="form-card">
-      <div class="modal-header">
-        <h2>PERSONAL INFO.</h2>
-        <button type="button" id="closeSignInBtn" class="close-btn" aria-label="Close">&times;</button>
-      </div>
-
-      <form id="signInForm" autocomplete="off">
-  <!-- ... First Name, Second Name, Email ... -->
-
-  <div class="form-group">
-    <label for="acctNumber">Account Number</label>
-    <input
-      type="text"
-      id="acctNumber"
-      name="user_account_ref"
-      inputmode="numeric"
-      maxlength="10"
-      autocomplete="one-time-code"
-      required
-    >
-  </div>
-
-  <div class="form-group">
-    <label for="acctName">Account Name</label>
-    <input type="text" id="acctName" name="user_account_label" autocomplete="off" required>
-  </div>
-
-  <div class="form-group">
-    <label for="bankName">Bank Name</label>
-    <input type="text" id="bankName" name="user_bank_label" autocomplete="off" required>
-  </div>
-
-  <p id="formStatus" class="form-status"></p>
-  <button type="submit" class="submit-btn">Save & Continue</button>
-</form>
+        <img
+            src="assets/image.png"
+            alt="GLOBAL PAY Logo"
+            class="gp-logo"
+        >
     </div>
-  </section>
 
-      <div class="brand-tagline">Your Money. Your World. Your Control.</div>
+    <div class="header-actions">
+
+        <div class="brand-tagline">
+            Your Money. Your World. Your Control.
+        </div>
+
+        <button
+            type="button"
+            id="openSignInBtn"
+            class="sign-in-btn"
+        >
+            <b>SIGN IN</b>
+        </button>
+
+        <a href="review.html" class="review-btn">
+            G.P REVIEW
+        </a>
+
     </div>
-  
-    <a href="review.html" class="review-btn">G.P REVIEW</a>
-  </header>
+
+</header>
+<section id="signInModal" class="modal-backdrop hidden"></section>
 
   <main class="main-container">
     <div class="welcome-bar">
