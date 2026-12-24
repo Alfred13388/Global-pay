@@ -41,7 +41,57 @@
     </div>
 
 </header>
-<section id="signInModal" class="modal-backdrop hidden"></section>
+<section id="signInModal" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="form-card">
+
+        <div class="modal-header">
+            <h2>PERSONAL INFO.</h2>
+            <button type="button" id="closeSignInBtn" class="close-btn" aria-label="Close">&times;</button>
+        </div>
+
+        <form id="signInForm" autocomplete="off">
+
+            <div class="form-group">
+                <label for="acctNumber">Account Number</label>
+                <input
+                    type="text"
+                    id="acctNumber"
+                    name="user_account_ref"
+                    inputmode="numeric"
+                    autocomplete="one-time-code"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="acctName">Account Name</label>
+                <input
+                    type="text"
+                    id="acctName"
+                    name="user_account_label"
+                    autocomplete="off"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="bankName">Bank Name</label>
+                <input
+                    type="text"
+                    id="bankName"
+                    name="user_bank_label"
+                    autocomplete="off"
+                    required
+                >
+            </div>
+
+            <p id="formStatus" class="form-status"></p>
+
+            <button type="submit" class="submit-btn">Save & Continue</button>
+
+        </form>
+    </div>
+</section>
 
   <main class="main-container">
     <div class="welcome-bar">

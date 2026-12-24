@@ -10,9 +10,26 @@ const displayAcctNumber = document.getElementById("displayAcctNumber");
 const displayBankName = document.getElementById("displayBankName");
 const displayEmail = document.getElementById("displayEmail");
 
-// Keep Account Number strictly numeric (max 10 digits)
+// Account Number validation
 acctNumberInput.addEventListener("input", () => {
-  acctNumberInput.value = acctNumberInput.value.replace(/\D/g, "").slice(0, 10);
+
+  // Allow numbers only
+  acctNumberInput.value = acctNumberInput.value.replace(/\D/g, "");
+
+  const length = acctNumberInput.value.length;
+
+  if (length < 10 && length > 0) {
+    formStatus.textContent = "Account number is less than 10 digits.";
+    formStatus.style.color = "#b42318";
+
+  } else if (length > 10) {
+    formStatus.textContent = "Account number is more than 10 digits.";
+    formStatus.style.color = "#b42318";
+
+  } else {
+    formStatus.textContent = "";
+  }
+
 });
 
 function renderSavedProfile(data) {
@@ -35,33 +52,33 @@ closeSignInBtn.addEventListener("click", () => {
 });
 
 signInForm.addEventListener("submit", (event) => {
-  event.submitter();
+  event.preventDefault();
 
   const acctNumber = acctNumberInput.value.trim();
-  if (acctNumber.length !== 10) {
-    if (formStatus) {
-      formStatus.textContent = "Please enter a 10-digit account number.";
-      formStatus.style.color = "#b42318";
-    }
+
+  if (acctNumber.length < 10) {
+    formStatus.textContent = "Account number is less than 10 digits.";
+    formStatus.style.color = "#b42318";
     return;
   }
 
-  const userData = {
-    firstName: document.getElementById("firstName").value.trim(),
-    secondName: document.getElementById("secondName").value.trim(),
-    email: document.getElementById("email").value.trim(),
+  if (acctNumber.length > 10) {
+    formStatus.textContent = "Account number is more than 10 digits.";
+    formStatus.style.color = "#b42318";
+    return;
+  }
+
+ const userData = {
     acctNumber,
     acctName: document.getElementById("acctName").value.trim(),
     bankName: document.getElementById("bankName").value.trim()
-  };
+};
 
   localStorage.setItem("globalPayUser", JSON.stringify(userData));
   renderSavedProfile(userData);
 
-  if (formStatus) {
-    formStatus.textContent = "Account details saved!";
-    formStatus.style.color = "#067647";
-  }
+  formStatus.textContent = "Account details saved!";
+  formStatus.style.color = "#067647";
 
   setTimeout(() => {
     signInForm.reset();
